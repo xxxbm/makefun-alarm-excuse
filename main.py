@@ -10,7 +10,7 @@ from pathlib import Path
 
 CLOCKS_DEFENSE = "I did ring"
 OWNERS_CRIME = "you slapped snooze like it owed you money"
-RESIGNATION = "so I took it personally and retired at 7:03."
+RESIGNATION = "so I took it personally and retired at 7:03 sharp."
 
 SPOKEN_LINE = f"{CLOCKS_DEFENSE} -- {OWNERS_CRIME}, {RESIGNATION}"
 
